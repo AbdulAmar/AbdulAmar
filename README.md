@@ -10,8 +10,8 @@
 Building practical web applications, APIs, and digital solutions.
 
 <p>
-  <a href="https://github.com/AzizPro-maker">
-    <img src="https://img.shields.io/badge/GitHub-AzizPro--maker-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/AbdulAmar">
+    <img src="https://img.shields.io/badge/GitHub-AbdulAmar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/amar-aziz-13a76a380/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -183,7 +183,7 @@ Science High School
 ## 🤝 Let's Connect
 
 <p>
-  <a href="https://github.com/AzizPro-maker">GitHub</a> ·
+  <a href="https://github.com/AbdulAmar">GitHub</a> ·
   <a href="https://www.linkedin.com/in/amar-aziz-13a76a380/">LinkedIn</a> ·
   <a href="https://instagram.com/aziz_amar56">Instagram</a> ·
   <a href="https://www.facebook.com/share/1C8jgdzd9A/">Facebook</a>
