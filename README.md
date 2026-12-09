@@ -5,7 +5,7 @@
 
 # Abdul Amar Aziz
 
-### Full Stack Web Developer | Backend & Application Development
+### Full Stack Web Developer | Backend & Application Development 
 
 Building practical web applications, APIs, and digital solutions.
 
@@ -43,6 +43,7 @@ I enjoy turning requirements into practical applications with clear functionalit
 - 📱 Familiar with Android application development using Java
 - 🗄️ Interested in databases, APIs, and integrated information systems
 - 🌱 Continuously learning and improving my software development skills
+- work as programmer in Islamic Hospital Muhammadiyah kendal
 
 ---
 
